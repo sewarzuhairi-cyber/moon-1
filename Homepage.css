@@ -8,7 +8,6 @@
     display: flex;
     gap:232.5px;
     padding: 21.84px 0px;
-    background-color: antiquewhite;
 }
 
 .list ul{
@@ -28,4 +27,22 @@ ul{
 }
 a{
     text-decoration: none;
+}
+
+.collection-section{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 80px 0px;
+}
+h2{
+    margin: 23px;
+}
+img{
+    width: 100%;
+}
+
+.collection{
+    width: calc( ( 100% - 90px ) / 4);
+    text-align: center;
 }
